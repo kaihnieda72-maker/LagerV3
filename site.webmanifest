@@ -1,0 +1,66 @@
+{
+  "name": "LV3.0 - Lagerverwaltung",
+  "short_name": "LV3.0",
+  "description": "Moderne Lagerverwaltungssoftware für lokale Nutzung",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#4f46e5",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "de",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Neue Buchung",
+      "short_name": "Buchung",
+      "description": "Schnellzugriff auf neue Buchung",
+      "url": "/buchung-anlegen",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Neuer Auftrag",
+      "short_name": "Auftrag",
+      "description": "Schnellzugriff auf neuen Auftrag",
+      "url": "/auftrag-anlegen",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Artikel scannen",
+      "short_name": "Scanner",
+      "description": "Barcode-Scanner öffnen",
+      "url": "/artikel?scan=true",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "375x667",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
